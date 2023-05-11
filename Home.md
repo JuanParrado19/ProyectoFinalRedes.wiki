@@ -7,6 +7,7 @@ La definición de SDN (Software-Defined Networking) se basa en la separación de
 SDN se basa en una arquitectura de red compuesta por tres capas: la capa de aplicación, la capa de control y la capa de datos [2]. La capa de aplicación proporciona servicios y aplicaciones de red a los usuarios finales, mientras que la capa de control es la capa centralizada que administra la red, establece políticas de seguridad y gestiona el tráfico de la red. Por último, la capa de datos transporta el tráfico de la red.
 
 ![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/6c1a1b25-66d4-42da-bda6-c00facc38f09)
+
 Fig 1. Arquitectura base de SDN
 
 ¿Por qué es importante SDN?
