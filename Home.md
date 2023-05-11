@@ -81,7 +81,7 @@ Referencias:
 
 9.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1511. https://doi.org/10.1007/s11277-021-08100-3
 
-10.	Alcívar, P., & Navia, M. (2020). Comparativa entre red tradicional y red definida por software: Caso de estudio ESPAM MFL / Comparison. . . ResearchGate.https://www.researchgate.net/publication/341622961_Comparativa_entre_red_tradicional_y_red_definida_por_software_Caso_de_estudio_ESPAM_MFL_Comparison_between_traditional_network_and_software_defined_network_Case_of_study_ESPAM_MFL
+10.	Alcívar, P., & Navia, M. (2020). Comparativa entre red tradicional y red definida por software: Caso de estudio ESPAM MFL / Comparison. ResearchGate.https://www.researchgate.net/publication/341622961_Comparativa_entre_red_tradicional_y_red_definida_por_software_Caso_de_estudio_ESPAM_MFL_Comparison_between_traditional_network_and_software_defined_network_Case_of_study_ESPAM_MFL
 
 11.	Barrera Pérez, M. Á. & Serrato Losada, N. Y. (2018). Estado del arte en redes definidas por software (SDN). Recuperado de: http://hdl.handle.net/11349/15613.
 
