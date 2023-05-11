@@ -5,6 +5,6 @@
 ## Montaje
 ## Configuración
 ## Funcionamiento
-# Resultados y Verificación de funcionamiento de la red en Mininet
-# Conclusiones
-# Referencias
+3. # Resultados y Verificación de funcionamiento de la red en Mininet
+4. # Conclusiones
+5. # Referencias
