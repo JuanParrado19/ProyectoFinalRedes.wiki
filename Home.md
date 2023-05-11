@@ -1,4 +1,91 @@
 # 1. Escrito sobre SDN
+
+¿Qué es SDN?
+
+La definición de SDN (Software-Defined Networking) se basa en la separación de la capa de control y la capa de datos en una red. En lugar de tener una arquitectura de red tradicional donde el hardware controla todas las funciones de la red, SDN utiliza un software centralizado para controlar el tráfico de la red. Esta separación permite una gestión más eficiente y programática del tráfico, así como una mayor flexibilidad en la implementación de políticas de seguridad y gestión de red. [1]
+
+SDN se basa en una arquitectura de red compuesta por tres capas: la capa de aplicación, la capa de control y la capa de datos [2]. La capa de aplicación proporciona servicios y aplicaciones de red a los usuarios finales, mientras que la capa de control es la capa centralizada que administra la red, establece políticas de seguridad y gestiona el tráfico de la red. Por último, la capa de datos transporta el tráfico de la red.
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/6c1a1b25-66d4-42da-bda6-c00facc38f09)
+Fig 1. Arquitectura base de SDN
+
+¿Por qué es importante SDN?
+
+SDN es importante porque proporciona una solución para la gestión de tráfico en las redes modernas. Con la creciente cantidad de dispositivos y aplicaciones que consumen ancho de banda, la gestión del tráfico se vuelve cada vez más compleja y difícil de administrar. SDN permite una gestión centralizada y programática del tráfico, lo que facilita la implementación de políticas de seguridad y la gestión de la red [3]. Además, SDN ofrece una mayor flexibilidad en la implementación de nuevas aplicaciones y servicios de red.
+
+La arquitectura de red SDN también permite una mayor eficiencia en la gestión del tráfico de red. Al separar la capa de control y la capa de datos, SDN permite que la gestión del tráfico se centralice en un solo punto de control, lo que mejora la eficiencia y la escalabilidad de la red.
+
+¿Cómo funciona SDN?
+
+En una red SDN, los dispositivos de red se denominan "reenviadores" o "conmutadores", y su función principal es llevar el tráfico de la red de un punto a otro. El controlador de la red es una aplicación de software centralizada que se comunica con los conmutadores para definir el camino que debe seguir el tráfico de la red. El controlador también es responsable de implementar políticas de seguridad y gestionar el tráfico de red. Los conmutadores de la red llevan el tráfico de la red de un punto a otro siguiendo las reglas establecidas por el controlador [4].
+
+El protocolo Open Flow es uno de los más utilizados en las redes SDN. Open Flow permite que el controlador de la red configure y administre los conmutadores de la red mediante la comunicación con el conmutador a través de una interfaz abierta [5]. De esta manera, el controlador puede enviar instrucciones al conmutador para configurar sus tablas de flujo y controlar el flujo de tráfico de la red.
+
+En resumen, SDN es un enfoque de red que separa la capa de control y la capa de datos en una red, lo que facilita la gestión centralizada y programática del tráfico. SDN es importante porque proporciona una solución
+
+¿Qué tipos existen?
+Hay varios tipos de SDN, incluyendo SDN basado en Open Flow, SDN basado en API ´s, SDN basado en red virtualizada y SDN basado en redes definidas por software empresarial.
+ 
+SDN basado en Open Flow: Este es el tipo de SDN más común y se basa en el protocolo Open Flow. En este enfoque, los dispositivos de red envían paquetes a un controlador de red centralizado que se encarga de tomar decisiones de enrutamiento y configuración de red [6]. El controlador de red programable puede comunicarse con los dispositivos de red mediante el protocolo Open Flow y usar una interfaz de programación de aplicaciones (API) para configurar la red.
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/9896aa58-fb47-4479-a2c0-135805e130fb)
+Fig 2. Redes SDN con diferentes componentes de red y aplicaciones [7]
+
+SDN basado en API ‘s: Este enfoque utiliza API ‘s para permitir la programación y la automatización de la red. En este caso, el controlador de red puede comunicarse con los dispositivos de red mediante API ‘s para programar y gestionar la red. Este enfoque puede ser útil para aquellos que no quieren utilizar el protocolo Open Flow [8].
+ 
+SDN basado en redes virtualizadas: En este enfoque, se utilizan técnicas de virtualización de red para crear múltiples redes virtuales en una sola infraestructura física. Cada red virtual se gestiona de forma independiente y se pueden programar y configurar de forma separada. Esto permite una mayor flexibilidad y escalabilidad en la gestión de la red [9].
+ 
+SDN basado en redes definidas por software empresarial: Este enfoque utiliza el software de red definido por el usuario para crear una red personalizada para una empresa o organización. La red se puede programar y configurar de forma centralizada, lo que permite una mayor eficiencia en la gestión de la red.
+ 
+ 
+¿Cuáles son las ventajas y limitaciones comparado al paradigma tradicional de redes?
+Las ventajas de SDN en comparación con el paradigma tradicional de redes incluyen:
+ 
+-Mayor flexibilidad y escalabilidad: SDN permite a las organizaciones desplegar aplicaciones, servicios e infraestructuras rápidamente para alcanzar los objetivos propuestos por empresas en el menor tiempo posible.
+
+-Mayor eficiencia en la gestión de la red.
+
+-Automatización de la red.
+
+-Reducción de los costos de gestión de la red: mediante la posibilidad de reutilizar el hardware existente, SDN limita la necesidad de invertir en hardware nuevo.
+
+-Posibilidad de crear servicios personalizados para los usuarios: permite crear nuevos tipos de aplicaciones y modelos de negocio por parte de las empresas, que las beneficia y aumenta el valor de sus redes
+
+Entre las limitaciones de SDN se encuentran:
+ 
+-Dependencia de un controlador de red centralizado.
+
+-Vulnerabilidades de seguridad en el controlador.
+
+-Dificultades en la configuración del controlador: para implementar una política que abarque a la red completamente, los administradores de red, deben configurar un alto número de mecanismos y aparatos. Por ejemplo, todas las veces que una nueva máquina virtual se introduce en la red
+
+-Posibles problemas de rendimiento en redes de gran escala: a la vez que las demandas de centros de datos aumentan rápidamente, la red debe crecer de la misma forma. Sin embargo, la red se vuelve más compleja con la suma de más aparatos de red que deben ser configurados y gestionados.
+
+Referencias:
+
+1.	Kantor, M., Biernacka, E., Boryło, P., Domżał, J., Jurkiewicz, P., Stypiński, M., & Wójcik, R. (2019). A survey on multi-layer IP and optical software-defned networks. Computer Networks, 162, 106844. https://doi.org/10.1016/J.COMNET.2019.06.022.
+
+2.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1510. https://doi.org/10.1007/s11277-021-08100-3
+
+3.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1512. https://doi.org/10.1007/s11277-021-08100-3
+
+4.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1513. https://doi.org/10.1007/s11277-021-08100-3
+
+5.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1519. https://doi.org/10.1007/s11277-021-08100-3
+
+6.	Tran, B., Elamin, M., Tran, N. et al. Performance Analysis of Software Defined Network Concepts in Networked Embedded Systems. Mobile Netw Appl 25, 2051 (2020). https://doi-org.ez.unisabana.edu.co/10.1007/s11036-020-01541-3
+
+7.	Tran, B., Elamin, M., Tran, N. et al. Performance Analysis of Software Defined Network Concepts in Networked Embedded Systems. Mobile Netw Appl 25, 2052 (2020). https://doi-org.ez.unisabana.edu.co/10.1007/s11036-020-01541-3
+
+8.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1512. https://doi.org/10.1007/s11277-021-08100-3
+
+9.	Hodaei, A. H., [Amin Hodaei], & Babaie, S. B., [Shahram Babaie]. (2021). A Survey on Trafc Management in Software‑Defned Networks: Challenges, Efective Approaches, and Potential Measures. Springer Nature, 1(1), 1511. https://doi.org/10.1007/s11277-021-08100-3
+
+10.	Alcívar, P., & Navia, M. (2020). Comparativa entre red tradicional y red definida por software: Caso de estudio ESPAM MFL / Comparison. . . ResearchGate.https://www.researchgate.net/publication/341622961_Comparativa_entre_red_tradicional_y_red_definida_por_software_Caso_de_estudio_ESPAM_MFL_Comparison_between_traditional_network_and_software_defined_network_Case_of_study_ESPAM_MFL
+
+11.	Barrera Pérez, M. Á. & Serrato Losada, N. Y. (2018). Estado del arte en redes definidas por software (SDN). Recuperado de: http://hdl.handle.net/11349/15613.
+
+
 # 2. Metodología, planteamiento, montaje, configuración y funcionamiento de la red en Mininet
 ## Metodología
 ## Planteamiento
