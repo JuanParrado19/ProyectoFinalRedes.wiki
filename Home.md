@@ -108,7 +108,9 @@ Después de finalizada la descarga de la maquina virtual, deberá dentro de la t
 
 Para la configuración del uso de Visual studio, se requiere descargar una extensión que nos permitirá tener un control remoto de los componentes programables de Mininet, el nombre de la extensión es remote ssh, al abrir esta extensión se deberá escribir lo que el agente de Vangrant nos responda cuando por medio de la terminal, en la altura de carpetas donde se encuentra alojada se escriba el comando para recibir su configuración, luego de eso, ya se podrá conectar con el host de la maquina virtual.
 
-Después de terminar estas configuraciones, ya se puede empezar a programar los componentes necesarios para la emulación de la red empresarial en archivos de python dentro de Visual studio, y luego ejecutara el archivo desde Mininet dentro de la maquina virtual para poder emular la red empresarial, y posteriormente realizar pruebas de conexión.
+Después de terminar estas configuraciones, ya se puede empezar a programar los componentes necesarios para la emulación de la red empresarial en archivos de python dentro de Visual studio, y luego ejecutara el archivo desde Mininet dentro de la maquina virtual para poder emular la red empresarial, y posteriormente realizar pruebas de conexión, estas pruebas se realizan desde la consola de vagrant.
+
+Ahora explicada la metodología usada para poder realizar el proyecto, se puede explicar el planteamiento de la red empresaria que se llevara acabo.
 
 ## Planteamiento
 ## Montaje
