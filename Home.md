@@ -89,6 +89,26 @@ Referencias:
 
 # 2. Metodología, planteamiento, montaje, configuración y funcionamiento de la red en Mininet
 ## Metodología
+
+Primeramente, para empezar la metodología, es necesario descargar varios aplicativos, que nos permitirán desarrollar de manera correcta el proyecto estos son los siguientes: 
+
+-Visual Studio code
+
+-Oracle Virtual box
+
+-Vagrant
+
+-Putty
+
+Y claramente Mininet, pero este se descarga ya estando dentro de la maquina virtual. Además de tener instalado python en el computador que será host de la maquina virtual.
+
+Para instalar la maquina virtual, primeramente se necesita una ubicación con permisos públicos, como puede ser por ejemplo el escritorio, ahí se guardara tanto la maquina virtual y el Vagrant, y el Putty, de igual manera ahí se localizaran los repositorios clonados de Git (Ya sea de la universidad de Washington o de otro repositorio), esto para que la maquina virtual tenga un acceso mas fácil a los componentes que requiere, y no necesite de pedir permisos de administrador cada vez que requiere un recurso.
+
+Después de finalizada la descarga de la maquina virtual, deberá dentro de la terminal de comandos de esta, escribir cientos comandos como lo son "Vagrant up", para configurar los demás servicios requeridos para el funcionamiento de la emulación de redes dentro de Mininet.
+
+Para la configuración del uso de Visual studio, se requiere descargar una extensión que nos permitirá tener un control remoto de los componentes programables de Mininet
+
+
 ## Planteamiento
 ## Montaje
 ## Configuración
