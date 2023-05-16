@@ -106,8 +106,9 @@ Para instalar la maquina virtual, primeramente se necesita una ubicación con pe
 
 Después de finalizada la descarga de la maquina virtual, deberá dentro de la terminal de comandos de esta, escribir cientos comandos como lo son "Vagrant up", para configurar los demás servicios requeridos para el funcionamiento de la emulación de redes dentro de Mininet.
 
-Para la configuración del uso de Visual studio, se requiere descargar una extensión que nos permitirá tener un control remoto de los componentes programables de Mininet
+Para la configuración del uso de Visual studio, se requiere descargar una extensión que nos permitirá tener un control remoto de los componentes programables de Mininet, el nombre de la extensión es remote ssh, al abrir esta extensión se deberá escribir lo que el agente de Vangrant nos responda cuando por medio de la terminal, en la altura de carpetas donde se encuentra alojada se escriba el comando para recibir su configuración, luego de eso, ya se podrá conectar con el host de la maquina virtual.
 
+Después de terminar estas configuraciones, ya se puede empezar a programar los componentes necesarios para la emulación de la red empresarial en archivos de python dentro de Visual studio, y luego ejecutara el archivo desde Mininet dentro de la maquina virtual para poder emular la red empresarial, y posteriormente realizar pruebas de conexión.
 
 ## Planteamiento
 ## Montaje
