@@ -125,6 +125,20 @@ Como principal reto se tiene en bloquear el trafico de el host no confiable haci
 
 
 ## Montaje
+
+Como montaje se tiene de referencia primeramente el archivo proporcionado por la universidad de Washintong y también la imagen mostrara en el punto anterior. 
+
+Sin embargo se explicara la forma de la creación de los dispositivos de red en el archivo de python, como ejemplo se mostrara la configuración de las IPS de cada host y servidor de la red empresarial:
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/1786244d-c481-40e7-a23b-8e7f8a4f933f)
+
+Y las subnets que se debe crear:
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/992e615b-3e0b-4b27-9a5b-7444a5e84751)
+
+Y el resto del montaje de la red es básicamente suministrado por el archivo que se nos da de la universidad de Washintong.
+
+
 ## Configuración
 ## Funcionamiento
 # 3. Resultados y Verificación de funcionamiento de la red en Mininet
