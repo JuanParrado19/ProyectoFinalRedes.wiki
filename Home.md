@@ -136,7 +136,7 @@ Y las subnets que se debe crear:
 
 ![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/992e615b-3e0b-4b27-9a5b-7444a5e84751)
 
-Y el resto del montaje de la red es básicamente suministrado por el archivo que se nos da de la universidad de Washintong.
+Y el resto del montaje de la red es básicamente suministrado por el archivo que se nos da de la universidad de Washintong. Como lo pueden ser los ID de los switches, de los routers o hasta de los hosts.
 
 
 ## Configuración
