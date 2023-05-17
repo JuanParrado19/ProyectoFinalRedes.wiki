@@ -113,6 +113,17 @@ Después de terminar estas configuraciones, ya se puede empezar a programar los 
 Ahora explicada la metodología usada para poder realizar el proyecto, se puede explicar el planteamiento de la red empresaria que se llevara acabo.
 
 ## Planteamiento
+
+Como planteamiento de red, se tiene como base el proyecto 2 de la universidad de Washintong, el cual se puede encontrar en el siguiente link: https://courses.cs.washington.edu/courses/csep561/22sp/projects/project2/. 
+
+La topología consta de una red empresarial de 4 vlans, ubicadas en 4 "pisos" distintos del edificio de la empresa a la cual pertenecera la red, ademas de4 switches, y un controlador de red, y finalmente un host no confiable, el cual intentara entrar a la red y posiblemente vulnerarla.
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/63116950/d2794e67-4581-4bc1-bdb3-d040e6824010)
+
+
+Como principal reto se tiene en bloquear el trafico de el host no confiable hacia el servidor, pero el resto de host si podria seguir comunicándose con el host no confiable, pero que el host no confiable no pueda descubrir las direcciones ip de las red privada de la empresa, esto quiere decir basicamente que se deben configurar ciertos Acl´s para que este trafico indeseado no afecte a la red empresarial. Esto se lograra creando un controlador Pox que cumpla con las condiciones que se requieren en la red empresarial.
+
+
 ## Montaje
 ## Configuración
 ## Funcionamiento
