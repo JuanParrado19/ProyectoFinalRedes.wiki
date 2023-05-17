@@ -173,3 +173,5 @@ Para poder generar esta Key, se utilizo el mismo aplicativo de Putty, el cual a 
 # 3. Resultados y Verificación de funcionamiento de la red en Mininet
 # 4. Conclusiones
 # 5.  Referencias
+* https://courses-cs-washington-edu.translate.goog/courses/csep561/22sp/projects/project2/?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es-419
+* https://courses-cs-washington-edu.translate.goog/courses/csep561/22sp/projects/project1/?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es-419
