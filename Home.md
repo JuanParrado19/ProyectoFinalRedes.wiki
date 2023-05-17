@@ -170,8 +170,37 @@ Para poder generar esta Key, se utilizo el mismo aplicativo de Putty, el cual a 
  
 
 ## Funcionamiento
+
+Para el funcionamiento de la red empresarial nos basamos en la red planteada por la red de Washington, para esto necesitamos unos conocimientos previos planteados en la parte uno, donde aprendemos a usar la consola de mininet para hacer pruebas y modificar el archivo de Python para la configuración de la topología.   
+
+Ahora, con la base del entorno de desarrollo que nos dan para mininet nos plantea una topología, donde debemos modificar para el funcionamiento de esta, por lo que nos encargamos de modificar el controlador, para este planteamos que cada uno de los switches tuvieran un identificador de tal forma que se en funciones se le asigne a cada uno de los dispositivos y este dentro tiene una función.  
+ En este caso usamos la misma función pero esta diseño del código nos permite escalar mucho más fácil la red si es requerido, la configuración que tiene este permite todo el tráfico en cualquiera de los puertos, ahora la importancia del switch 21, es que este funciona como un Router, este es la única conexión directa entre No-trust y el servidor, por las especificaciones del proyecto e justamente lo que estamos evitando, por lo que se especifica que este tipo de trafico de 0x800 no se permita, este número nos indica que es tráfico UDP/TCP. 
+
+  Por otra parte, se especifica que el tráfico ICMP (el cual tiene identificador de 1) no fluya entre ninguno de los demás switches si este proviene del No-trust.
+
+
+
 # 3. Resultados y Verificación de funcionamiento de la red en Mininet
+
+Para la verificación y el análisis de los resultados revisamos los comandos ofrecidos por el instructor además de los que nos da la Universidad de Washington.  Inicialmente verificamos la configuración de todos los dispositivos, con un dump-flows, en este podemos ver que cada uno de los switches que configuramos (incluido el switch que actúa de Router) están activos en la topología.
+
+<img width="442" alt="image" src="https://github.com/JuanParrado19/ProyectoFinalRedes/assets/88839008/be7fb472-73af-44b7-bcea-c8474462b8c6">
+
+Por otro lado, hicimos un pingall, donde podemos ver que cada dispositivo tiene acceso a los demás, menos el hnotrust, ya que este mediante pings (ICMP) no puede fluir, por lo que gran parte del tráfico total no fluye.   Ademas un iperf entre hnotrust y h10, este tráfico si se permite, y podemos ver que si existe la conectividad esperada, mismo caso para h10 con el servidor, estos también funcionan sin problema alguno.
+Por último se verifica la conexión del hnotrust al servidor y vemos que la conexión toca cancelarla, por que queda cargando sin mandar mensaje de confirmación de al menos fallo, por lo que se intuye que no logra conectarse.
+
+<img width="442" alt="image" src="https://github.com/JuanParrado19/ProyectoFinalRedes/assets/88839008/cc4752a0-4c09-4a2c-9f5e-c1c97e828ba1">
+
 # 4. Conclusiones
+
+Podemos concluir de este proyecto que utilizar maquinas virtuales para la creación y montaje de topologías empresariales tiene varios retos a la vista. Ya que tanto la conexión y el simple montaje de una maquina virtual que corra mininet es bastante complejo. 
+
+Viendo el proyecto desde una perspectiva de conocimiento, el hecho de poder crear redes empresariales dentro de una maquina virtual realmente es algo ventajoso, ya que al poder emular todos los componentes de una red dentro de la VM y poder configurar de manera muy concreta el funcionamiento y las reglas que tiene cada uno de los dispositivos, es de gran ayuda para poder comprender como funcionan las redes.
+
+Por otro lado, el hecho de correr mininet dentro de una maquina virtual y configurarlo con POX nos permite configuraciones mucho más concretas ya que el codigo que se debe de escribir tiene que ser muy específico en donde se debe de implementar cada uno de los conocimientos que hemos ido recolectando de las materias de redes. En esta parte del proyecto hubo varios retos para poder cumplir con las especificaciones de la red empresarial, en los cuales implementamos reglas dentro de los dispositivos conectados para impedir tráfico de protocolos específicos.
+
+Por último, los retos presentados dentro de este proyecto fueron grandes, pero a través de la investigación y perspicacia se logró completar cada uno de los requerimientos. Los retos principalmente estuvieron dentro de la configuración de la Virtual Machine para que pudiera correr Mininet, pox, Python y etc. Además, los complementos como PuTTY o Vagrant tuvieron mucho peso en los conocimientos que teníamos que adquirir para poder comprender el funcionamiento de estas herramientas. Además de esto se presentó una gran barrera de conocimientos acerca de programación en Python con Pox y mininet, ya que la mayoría de los comandos eran desconocidos.
+
 # 5.  Referencias
 * https://courses-cs-washington-edu.translate.goog/courses/csep561/22sp/projects/project2/?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es-419
 * https://courses-cs-washington-edu.translate.goog/courses/csep561/22sp/projects/project1/?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es-419
