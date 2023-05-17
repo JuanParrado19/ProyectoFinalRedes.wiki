@@ -140,6 +140,35 @@ Y el resto del montaje de la red es básicamente suministrado por el archivo que
 
 
 ## Configuración
+Primero clonamos el repositorio de mininet que contiene todos los archivos necesarios para poder trabajar en la maquina virtual. Despues de tener la VM (Virtual Machine) corriendo, configuramos SSH dentro de Visual Studio, el cual nos permite trabajar archivos dentro de la VM. 
+Para poder configurar el SSH se necesita instalar un plugin de Visual Studio el cual nos permita trabajar SSH remoto. Con esto podremos configurar ssh a través del terminal la configuración se muestra con el comando Vagrant ssh-config. 
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/99045699/ab1d9ce8-d973-4023-b67a-34c1cc52587d)
+
+Ya configurado el SSH, empezamos a trabajar dentro de los archivos de la maquina virtual. En donde para poder configurar la red empresarial, tenemos que modificar el controlador. 
+ 
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/99045699/c596b6c0-1128-470f-83c9-8612a562f597)
+
+Para poder modificar este controlador, es necesario tener Python instalado dentro de la maquina virtual. Además de POX mismo. Esto se logra a través del comando pip install pox. Python normalmente ya está instalado despues de haber clonado el repositorio y realizar el Vagrant up dentro de la carpeta de este. 
+Para la configuración de la maquina virtual. Se descargo Virtual Box, y desde ahí se ejecuta el Linux Ubuntu. 
+ 
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/99045699/8cf85ec6-8978-4112-87d5-27b0b931190d)
+
+Despues de tener la maquina corriendo. Es necesario crear varias instancias de esta maquina para poder correr el controlador POX junto a la topología de red empresarial. Por lo que utilizamos PuTTY Para poder levantar estas instancias. 
+
+La configuración de PuTTY se hace a través del SSH. En donde copiamos todos los datos de configuración dentro de PuTTY, creamos una llave de acceso privado para que acceder entrar a la maquina virtual y crear instancias de esta. 
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/99045699/7c481ab0-a479-47bd-a5c9-42684c118dcf)
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/99045699/260f939d-3fb7-4cef-b7e2-725b2f0c7df3)
+
+
+Para poder generar esta Key, se utilizo el mismo aplicativo de Putty, el cual a través de una ruta nos crea la key privada.
+
+![image](https://github.com/JuanParrado19/ProyectoFinalRedes/assets/99045699/cc5b595a-466d-428c-a1e7-d4375c90486d)
+
+  
+ 
+
 ## Funcionamiento
 # 3. Resultados y Verificación de funcionamiento de la red en Mininet
 # 4. Conclusiones
